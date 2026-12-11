@@ -1,6 +1,6 @@
 cask "glance" do
-  version "0.3.0"
-  sha256 "711db7c0cbb8166d1d46af0370d2c2f2ed62e839aa82fe49fd9c532a39cdc3ad"
+  version "0.3.1"
+  sha256 "8c334e6eb0b442f56f63b2651f190d78789c13af49e72986744005965a9e6559"
 
   url "https://github.com/maging-studio/glance/releases/download/v#{version}/Glance-#{version}.dmg",
       verified: "github.com/maging-studio/glance/"
